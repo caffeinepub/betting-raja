@@ -1,0 +1,171 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Betting Raja – Betting/Gaming Landing Site Clone with WhatsApp CTA",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Build a full landing page site named 'Betting Raja' with navigation bar, hero/banner section, featured games/sports grid, promotions/bonuses section, and footer",
+      "acceptanceCriteria": [
+        "Navigation bar is present with logo 'Betting Raja' and menu links",
+        "Hero section with a large banner/headline is visible",
+        "A featured games or sports betting grid section is rendered",
+        "A promotions or bonuses section is rendered",
+        "A footer with navigation links is rendered"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Replace the existing app shell with a full landing page layout containing: navigation bar component, hero section, games grid section, promotions section, and footer. Import and render all section components in the correct order."
+        },
+        {
+          "path": "frontend/src/components/NavigationBar.tsx",
+          "operation": "create",
+          "description": "Create a navigation bar component displaying 'Betting Raja' logo on the left and menu links (Sports, Casino, Live Games, Promotions, Support) on the right. Style with sticky positioning and dark background. All links must be wired to open the WhatsApp URL (handled in REQ-2)."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create a hero section component with a large headline 'Welcome to Betting Raja – Premium Betting & Gaming', a subheadline, and a prominent CTA button. Use the generated hero banner image frontend/public/assets/generated/hero-banner.dim_1440x600.png as the background. Apply gradient overlay for text readability."
+        },
+        {
+          "path": "frontend/src/components/GamesGrid.tsx",
+          "operation": "create",
+          "description": "Create a featured games grid component displaying four game cards: Cricket, Casino, Football, and Poker. Each card shows a title, brief description, and thumbnail image using the generated card images: frontend/public/assets/generated/game-card-cricket.dim_400x300.png, frontend/public/assets/generated/game-card-casino.dim_400x300.png, frontend/public/assets/generated/game-card-football.dim_400x300.png, and frontend/public/assets/generated/game-card-poker.dim_400x300.png. Use a responsive grid layout. All cards must be clickable (handled in REQ-2)."
+        },
+        {
+          "path": "frontend/src/components/PromotionsSection.tsx",
+          "operation": "create",
+          "description": "Create a promotions section component with heading 'Exclusive Bonuses & Offers' and 3-4 promotion cards (e.g., 'Welcome Bonus', 'Cashback', 'Loyalty Rewards'). Use the generated promo banner image frontend/public/assets/generated/promo-banner.dim_1440x400.png as section background. Each card displays title, description, and CTA button. All cards must be clickable (handled in REQ-2)."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create a footer component with three columns: About Us (Company info), Quick Links (Sports, Casino, Promotions, Support), and Contact (Social media, Email). Include copyright text at bottom. All footer links must be wired to open the WhatsApp URL (handled in REQ-2)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "All clickable elements must open the WhatsApp deep link in a new browser tab instead of navigating internally",
+      "acceptanceCriteria": [
+        "Clicking any nav link opens the WhatsApp URL in a new tab",
+        "Clicking any button (e.g. 'Play Now', 'Join', 'Claim Bonus') opens the WhatsApp URL in a new tab",
+        "Clicking any game card or promo card opens the WhatsApp URL in a new tab",
+        "Clicking any footer link opens the WhatsApp URL in a new tab",
+        "No internal page routing is triggered by any click"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/utils/whatsapp.ts",
+          "operation": "create",
+          "description": "Create a utility module exporting a constant WHATSAPP_URL with value 'https://api.whatsapp.com/send?phone=917578900242&text=I%20want%20New%20Reddyanna%20%20Id%20!!!!!!!!!!!!!!' and a helper function openWhatsApp() that opens this URL in a new tab using window.open with target='_blank' and rel='noopener noreferrer'."
+        },
+        {
+          "path": "frontend/src/components/NavigationBar.tsx",
+          "operation": "modify",
+          "description": "Import openWhatsApp from utils/whatsapp.ts. Wire all navigation menu links to call openWhatsApp() on click instead of using href or router navigation. Use onClick handlers with preventDefault to ensure no default link behavior."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Import openWhatsApp from utils/whatsapp.ts. Wire the hero CTA button to call openWhatsApp() on click."
+        },
+        {
+          "path": "frontend/src/components/GamesGrid.tsx",
+          "operation": "modify",
+          "description": "Import openWhatsApp from utils/whatsapp.ts. Make each game card clickable by wrapping it in a clickable div with onClick handler calling openWhatsApp(). Apply cursor-pointer style."
+        },
+        {
+          "path": "frontend/src/components/PromotionsSection.tsx",
+          "operation": "modify",
+          "description": "Import openWhatsApp from utils/whatsapp.ts. Wire all CTA buttons and make promotion cards clickable by adding onClick handlers calling openWhatsApp()."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Import openWhatsApp from utils/whatsapp.ts. Wire all footer links (Quick Links, Social media, Email) to call openWhatsApp() on click instead of using href. Use onClick handlers with preventDefault."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Apply a bold, visually striking color theme using deep gold, dark crimson red, and near-black as primary palette with glowing/gradient effects on CTAs and headings",
+      "acceptanceCriteria": [
+        "Primary colors (gold, crimson, dark background) are applied consistently across all sections",
+        "Headings and CTAs use gradient or glowing text/button effects",
+        "The theme is visually cohesive and distinct — not blue/purple"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend the Tailwind theme to define custom colors: 'gold' (#FFD700), 'crimson' (#8B0000), 'near-black' (#0D0D0D), and accent variations. Add custom gradient utilities for gold-to-crimson gradients and text shadows for glowing effects."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Set global background to near-black (#0D0D0D) and default text color to a light shade for contrast. Define CSS custom properties for the color palette (--color-gold, --color-crimson, --color-near-black). Add reusable classes for gradient text (.text-gradient-gold-crimson) and glowing button effects (.btn-glow) using box-shadow and background gradients."
+        },
+        {
+          "path": "frontend/src/components/NavigationBar.tsx",
+          "operation": "modify",
+          "description": "Apply the custom color theme: dark background with gold accents on hover. Use the brand colors for logo text (gold) and menu links (gold on hover)."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Apply gradient text effect to the main headline using the .text-gradient-gold-crimson class. Style the CTA button with glowing effect using .btn-glow class and gold/crimson gradient background."
+        },
+        {
+          "path": "frontend/src/components/GamesGrid.tsx",
+          "operation": "modify",
+          "description": "Style game cards with dark background, gold borders, and crimson accents on hover. Apply glowing border effect on hover using box-shadow with gold color."
+        },
+        {
+          "path": "frontend/src/components/PromotionsSection.tsx",
+          "operation": "modify",
+          "description": "Apply gradient background overlay using crimson and gold. Style promotion cards with dark backgrounds, gold headings, and glowing CTA buttons using the .btn-glow class."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Apply dark near-black background with gold text for headings and crimson accents for links on hover. Ensure visual consistency with the overall theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Render the AI-generated realistic images throughout the site in hero banner, game/sports card thumbnails, and promotions section background",
+      "acceptanceCriteria": [
+        "Hero section displays the generated hero banner image as background",
+        "Each game/sport card displays a corresponding generated card image",
+        "Promotions section displays the generated promotions background image",
+        "Images render without distortion and are responsive"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Set the hero section background to use the generated hero banner image frontend/public/assets/generated/hero-banner.dim_1440x600.png. Use background-size: cover and background-position: center for responsive scaling. Apply a dark gradient overlay to ensure text readability."
+        },
+        {
+          "path": "frontend/src/components/GamesGrid.tsx",
+          "operation": "modify",
+          "description": "Wire the generated game card images into each game card: Cricket card uses frontend/public/assets/generated/game-card-cricket.dim_400x300.png, Casino card uses frontend/public/assets/generated/game-card-casino.dim_400x300.png, Football card uses frontend/public/assets/generated/game-card-football.dim_400x300.png, and Poker card uses frontend/public/assets/generated/game-card-poker.dim_400x300.png. Use img elements with object-fit: cover for consistent aspect ratios."
+        },
+        {
+          "path": "frontend/src/components/PromotionsSection.tsx",
+          "operation": "modify",
+          "description": "Set the promotions section background to use the generated promo banner image frontend/public/assets/generated/promo-banner.dim_1440x400.png. Use background-size: cover and background-position: center. Apply a dark overlay to maintain text contrast."
+        },
+        {
+          "path": "frontend/src/components/NavigationBar.tsx",
+          "operation": "modify",
+          "description": "Display the generated logo icon image frontend/public/assets/generated/logo-icon.dim_128x128.png next to the 'Betting Raja' text in the navigation bar. Use an img element with appropriate width and height (e.g., 40x40 or 48x48) for the logo icon."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "kind": "build_request",
+  "title": "Betting Raja – Betting/Gaming Landing Site Clone with WhatsApp CTA",
+  "projectName": "Betting Raja",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Build a full landing page site named 'Betting Raja' that mirrors the layout and section structure of https://bj9.com/vn/en — including a top navigation bar, hero/banner section, featured games/sports grid, promotions/bonuses section, and footer with links.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "clone this website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation bar is present with logo 'Betting Raja' and menu links",
+        "Hero section with a large banner/headline is visible",
+        "A featured games or sports betting grid section is rendered",
+        "A promotions or bonuses section is rendered",
+        "A footer with navigation links is rendered"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Every clickable element — all navigation links, buttons, game cards, promotion cards, footer links, and CTAs — must open the WhatsApp deep link 'https://api.whatsapp.com/send?phone=917578900242&text=I%20want%20New%20Reddyanna%20%20Id%20!!!!!!!!!!!!!!' in a new browser tab instead of navigating internally.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "on every link click navigate to open whatsapp link \"https://api.whatsapp.com/send?phone=917578900242&text=I%20want%20New%20Reddyanna%20%20Id%20!!!!!!!!!!!!!!\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "Clicking any nav link opens the WhatsApp URL in a new tab",
+        "Clicking any button (e.g. 'Play Now', 'Join', 'Claim Bonus') opens the WhatsApp URL in a new tab",
+        "Clicking any game card or promo card opens the WhatsApp URL in a new tab",
+        "Clicking any footer link opens the WhatsApp URL in a new tab",
+        "No internal page routing is triggered by any click"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Apply a bold, visually striking color theme using deep gold (#FFD700), dark crimson red (#8B0000), and near-black (#0D0D0D) as the primary palette — with bright accent highlights — to give the site a premium high-stakes betting aesthetic. Use strong typography and glowing/gradient effects on CTAs and headings.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Choose attractive color theme"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Primary colors (gold, crimson, dark background) are applied consistently across all sections",
+        "Headings and CTAs use gradient or glowing text/button effects",
+        "The theme is visually cohesive and distinct — not blue/purple"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Render the AI-generated realistic images (stored in frontend/public/assets/generated) throughout the site: hero banner, game/sports card thumbnails, and promotions section background.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "use nano bana pro to generate realestic AI based Images"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays the generated hero banner image as background",
+        "Each game/sport card displays a corresponding generated card image",
+        "Promotions section displays the generated promotions background image",
+        "Images render without distortion and are responsive"
+      ]
+    }
+  ],
+  "constraints": [
+    "Every clickable element must open the WhatsApp link — no internal routing allowed",
+    "Site name must be 'Betting Raja' — not the original site name",
+    "Do not use blue or purple as primary colors"
+  ],
+  "nonGoals": [
+    "No backend logic or data persistence is required",
+    "No user authentication or account system",
+    "No real payment or betting functionality",
+    "No direct scraping or copying of copyrighted assets from bj9.com"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Realistic cinematic hero banner for a premium online betting and sports gaming platform — dramatic stadium lights, golden trophy, and playing cards in a dark luxury environment (hero-banner.dim_1440x600.png)",
+      "Realistic close-up of a cricket match in action with dramatic stadium lighting and crowd blur bokeh background (game-card-cricket.dim_400x300.png)",
+      "Realistic spinning casino roulette wheel with golden chips and dramatic lighting on dark background (game-card-casino.dim_400x300.png)",
+      "Realistic football match action shot with stadium floodlights and blurred crowd in background (game-card-football.dim_400x300.png)",
+      "Realistic luxury poker table with gold chips, playing cards, and atmospheric moody lighting (game-card-poker.dim_400x300.png)",
+      "Dramatic golden explosion of coins and confetti on dark background for a promotions/bonus section banner (promo-banner.dim_1440x400.png)",
+      "Ornate golden crown logo icon on dark background, glowing with subtle light rays (logo-icon.dim_128x128.png)"
+    ],
+    "edits": []
+  }
+}

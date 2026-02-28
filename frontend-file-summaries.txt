@@ -1,0 +1,13 @@
+{
+  "frontend/src/utils/whatsapp.ts": "Utility module exporting the WhatsApp deep link URL constant and an `openWhatsApp()` helper that opens it in a new tab with noopener/noreferrer.",
+  "frontend/src/components/NavigationBar.tsx": "Sticky top navigation bar with the Betting Raja logo (image + text), desktop nav links with hover underline effects, a mobile hamburger menu, and a \"Join Now\" CTA — all wired to open WhatsApp.",
+  "frontend/src/components/HeroSection.tsx": "Full-viewport hero section with the AI-generated banner as background, gradient overlays, animated glow orbs, gradient headline, dual CTA buttons, trust badges, and a stats bar — all clicks open WhatsApp.",
+  "frontend/src/components/GamesGrid.tsx": "Responsive 4-column games grid featuring Cricket, Casino, Football, and Poker cards with AI-generated images, hover glow effects, badges, and player counts — all cards open WhatsApp on click.",
+  "frontend/src/components/PromotionsSection.tsx": "Promotions section with the AI-generated promo banner background, four bonus cards (Welcome Bonus, Cashback, Loyalty, Refer & Earn), and a special launch offer banner — all elements open WhatsApp.",
+  "frontend/src/components/LiveScoresSection.tsx": "Live scores ticker section showing 4 mock live matches (cricket, football, tennis, basketball) with animated LIVE badges and \"Bet Now\" links — all open WhatsApp.",
+  "frontend/src/components/TestimonialsSection.tsx": "Testimonials section with three winner cards showing avatar, name, location, star rating, winnings amount, and quote — all cards open WhatsApp on click.",
+  "frontend/src/components/Footer.tsx": "Full footer with a top CTA strip, brand column with social icons, Quick Links, Support links, Contact info, trust badges, copyright, and caffeine.ai attribution — all links open WhatsApp.",
+  "frontend/src/App.tsx": "Root app component assembling the full Betting Raja landing page: NavigationBar, HeroSection, LiveScoresSection, GamesGrid, PromotionsSection, TestimonialsSection, and Footer.",
+  "frontend/src/index.css": "Global styles with OKLCH-based gold/crimson/near-black design tokens, Google Fonts import (Oswald, Rajdhani, Inter), gradient text utilities, glowing button styles, and custom scrollbar.",
+  "frontend/tailwind.config.js": "Extended Tailwind config adding custom gold/crimson/near-black color tokens, heading/body font families, glow box shadows, gradient background utilities, and shimmer/glow-pulse animations."
+}

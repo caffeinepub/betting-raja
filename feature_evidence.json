@@ -1,0 +1,96 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-build-a-full-landing-page-site-named-betting-raja-that-mirrors-the-layout-and-section-structure-of-https-bj9-com-vn-en-including-a-top-navigation-bar-hero-banner-section-featured-games-sports-grid-promotions-bonuses-section-and-footer-with-links",
+      "featureTitle": "Build a full landing page site named 'Betting Raja' that mirrors the layout and section structure of https://bj9.com/vn/en — including a top navigation bar, hero/banner section, featured games/sports grid, promotions/bonuses section, and footer with links.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/GamesGrid.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/NavigationBar.tsx",
+        "frontend/src/components/PromotionsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-every-clickable-element-all-navigation-links-buttons-game-cards-promotion-cards-footer-links-and-ctas-must-open-the-whatsapp-deep-link-https-api-whatsapp-com-send-phone-917578900242-text-i-20want-20new-20reddyanna-20-20id-20-in-a-new-browser-tab-instead-of-navigating-internally",
+      "featureTitle": "Every clickable element — all navigation links, buttons, game cards, promotion cards, footer links, and CTAs — must open the WhatsApp deep link 'https://api.whatsapp.com/send?phone=917578900242&text=I%20want%20New%20Reddyanna%20%20Id%20!!!!!!!!!!!!!!' in a new browser tab instead of navigating internally.",
+      "files": [
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/GamesGrid.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/NavigationBar.tsx",
+        "frontend/src/components/PromotionsSection.tsx",
+        "frontend/src/utils/whatsapp.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-bold-visually-striking-color-theme-using-deep-gold-ffd700-dark-crimson-red-8b0000-and-near-black-0d0d0d-as-the-primary-palette-with-bright-accent-highlights-to-give-the-site-a-premium-high-stakes-betting-aesthetic-use-strong-typography-and-glowing-gradient-effects-on-ctas-and-headings",
+      "featureTitle": "Apply a bold, visually striking color theme using deep gold (#FFD700), dark crimson red (#8B0000), and near-black (#0D0D0D) as the primary palette — with bright accent highlights — to give the site a premium high-stakes betting aesthetic. Use strong typography and glowing/gradient effects on CTAs and headings.",
+      "files": [
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/GamesGrid.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/NavigationBar.tsx",
+        "frontend/src/components/PromotionsSection.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-the-ai-generated-realistic-images-stored-in-frontend-public-assets-generated-throughout-the-site-hero-banner-game-sports-card-thumbnails-and-promotions-section-background",
+      "featureTitle": "Render the AI-generated realistic images (stored in frontend/public/assets/generated) throughout the site: hero banner, game/sports card thumbnails, and promotions section background.",
+      "files": [
+        "frontend/src/components/GamesGrid.tsx",
+        "frontend/src/components/HeroSection.tsx",
+        "frontend/src/components/NavigationBar.tsx",
+        "frontend/src/components/PromotionsSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

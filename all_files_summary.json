@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as a placeholder backend with no logic implemented.",
+  "feature_evidence.json": "Feature evidence report mapping implemented features (landing page layout, WhatsApp deep links, color theme, AI images) to their source files, components, and test IDs with confidence ratings.",
+  "frontend-file-summaries.txt": "JSON document providing one-sentence descriptions of each frontend source file, serving as a quick reference for the project's component and utility structure.",
+  "frontend/index.css": "Base Tailwind CSS entry file defining OKLCH-based CSS custom properties for light and dark theme design tokens (colors, borders, radius, chart colors).",
+  "frontend/index.html": "HTML entry point for the Betting Raja app, mounting the React app at the `#root` div and loading the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component that composes the full Betting Raja landing page by assembling NavigationBar, HeroSection, LiveScoresSection, GamesGrid, PromotionsSection, TestimonialsSection, and Footer.",
+  "frontend/src/components/Footer.tsx": "Full-page footer with a top CTA strip, brand/social column, Quick Links, Support links, contact info, and trust badges — all interactive elements open the WhatsApp deep link.",
+  "frontend/src/components/GamesGrid.tsx": "Responsive 4-column grid showcasing Cricket, Casino, Football, and Poker game cards with AI-generated images, badges, and player counts — all cards open WhatsApp on click.",
+  "frontend/src/components/HeroSection.tsx": "Full-viewport hero section with an AI-generated background image, gradient overlays, animated glow orbs, a gradient headline, dual CTA buttons, trust badges, and a stats bar — all clicks open WhatsApp.",
+  "frontend/src/components/LiveScoresSection.tsx": "Displays a grid of hardcoded live sports match scores (cricket, football, tennis, basketball) with animated LIVE badges; each card is clickable and opens WhatsApp.",
+  "frontend/src/components/NavigationBar.tsx": "Sticky top navigation bar with logo, desktop nav links, a 'Join Now' CTA, and a responsive mobile hamburger menu; all interactive elements trigger the WhatsApp opener.",
+  "frontend/src/components/PromotionsSection.tsx": "Renders a four-card promotions grid (Welcome Bonus, Daily Cashback, Loyalty Rewards, Refer & Earn) over a decorative background, with each card opening WhatsApp on click.",
+  "frontend/src/components/TestimonialsSection.tsx": "Shows three user testimonial cards with star ratings, winnings amounts, and quotes; clicking any card opens WhatsApp.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor (anonymous or authenticated) using React Query, and invalidates dependent queries whenever the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an Internet Identity authentication context and hook, managing AuthClient creation, login/logout flow, identity persistence, and delegation validity checks.",
+  "frontend/src/index.css": "Global stylesheet that imports fonts, defines the Betting Raja color palette as CSS custom properties, and declares reusable Tailwind component classes for gradients, glow buttons, and shadows.",
+  "frontend/src/main.tsx": "React app entry point that wraps the App component with QueryClientProvider and InternetIdentityProvider before mounting to the DOM.",
+  "frontend/src/utils/whatsapp.ts": "Exports the WhatsApp deep-link URL constant and a helper function to open it in a new tab, optionally suppressing a click event.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration defining custom color tokens (gold, crimson, near-black, sidebar, chart, etc.), custom font families, and plugins for typography, container queries, and animations.",
+  "project_state.json": "Project state manifest describing the 'Betting Raja' site requirements: cloning bj9.com layout, routing all clicks to a WhatsApp URL, applying a gold/crimson/dark theme, and listing required AI-generated images and existing implemented features."
+}

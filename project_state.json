@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Clone the website at https://bj9.com/vn/en as 'Betting Raja' — a betting/gaming landing site. Every link click should open WhatsApp: https://api.whatsapp.com/send?phone=917578900242&text=I%20want%20New%20Reddyanna%20%20Id%21%21%21%21%21%21%21%21%21%21%21%21%21. Use an attractive color theme and AI-generated realistic images.",
+  "architectural_notes": [
+    "All internal links and CTA buttons must redirect to the WhatsApp URL instead of their original href",
+    "Site branding: name is 'Betting Raja'; replace all references to original brand"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Realistic cinematic hero banner for a premium online betting and sports gaming platform — dramatic stadium lights, golden trophy, and playing cards in a dark luxury environment (hero-banner.dim_1440x600.png)\n- Realistic close-up of a cricket match in action with dramatic stadium lighting and crowd blur bokeh background (game-card-cricket.dim_400x300.png)\n- Realistic spinning casino roulette wheel with golden chips and dramatic lighting on dark background (game-card-casino.dim_400x300.png)\n- Realistic football match action shot with stadium floodlights and blurred crowd in background (game-card-football.dim_400x300.png)\n- Realistic luxury poker table with gold chips, playing cards, and atmospheric moody lighting (game-card-poker.dim_400x300.png)\n- Dramatic golden explosion of coins and confetti on dark background for a promotions/bonus section banner (promo-banner.dim_1440x400.png)\n- Ornate golden crown logo icon on dark background, glowing with subtle light rays (logo-icon.dim_128x128.png)",
+  "existing_features": [
+    {
+      "id": "feature-build-a-full-landing-page-site-named-betting-raja-that-mirrors-the-layout-and-section-structure-of-https-bj9-com-vn-en-including-a-top-navigation-bar-hero-banner-section-featured-games-sports-grid-promotions-bonuses-section-and-footer-with-links",
+      "title": "Build a full landing page site named 'Betting Raja' that mirrors the layout and section structure of https://bj9.com/vn/en — including a top navigation bar, hero/banner section, featured games/sports grid, promotions/bonuses section, and footer with links.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-every-clickable-element-all-navigation-links-buttons-game-cards-promotion-cards-footer-links-and-ctas-must-open-the-whatsapp-deep-link-https-api-whatsapp-com-send-phone-917578900242-text-i-20want-20new-20reddyanna-20-20id-20-in-a-new-browser-tab-instead-of-navigating-internally",
+      "title": "Every clickable element — all navigation links, buttons, game cards, promotion cards, footer links, and CTAs — must open the WhatsApp deep link 'https://api.whatsapp.com/send?phone=917578900242&text=I%20want%20New%20Reddyanna%20%20Id%20!!!!!!!!!!!!!!' in a new browser tab instead of navigating internally.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-bold-visually-striking-color-theme-using-deep-gold-ffd700-dark-crimson-red-8b0000-and-near-black-0d0d0d-as-the-primary-palette-with-bright-accent-highlights-to-give-the-site-a-premium-high-stakes-betting-aesthetic-use-strong-typography-and-glowing-gradient-effects-on-ctas-and-headings",
+      "title": "Apply a bold, visually striking color theme using deep gold (#FFD700), dark crimson red (#8B0000), and near-black (#0D0D0D) as the primary palette — with bright accent highlights — to give the site a premium high-stakes betting aesthetic. Use strong typography and glowing/gradient effects on CTAs and headings.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-the-ai-generated-realistic-images-stored-in-frontend-public-assets-generated-throughout-the-site-hero-banner-game-sports-card-thumbnails-and-promotions-section-background",
+      "title": "Render the AI-generated realistic images (stored in frontend/public/assets/generated) throughout the site: hero banner, game/sports card thumbnails, and promotions section background.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Clone bj9.com/vn/en layout and structure as 'Betting Raja'",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Every link/button click opens WhatsApp deep link: https://api.whatsapp.com/send?phone=917578900242&text=I%20want%20New%20Reddyanna%20%20Id%21%21%21%21%21%21%21%21%21%21%21%21%21",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Apply attractive color theme distinct from original site",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Use AI-generated realistic images (nano bana pro style) throughout the site",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Betting Raja",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
